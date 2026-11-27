@@ -1,0 +1,17 @@
+ESPERANZA - PROYECTO ANDROID INICIAL
+
+Este proyecto genera una aplicación Android nativa (no una página web).
+Incluye:
+- Pantalla sencilla con letras y botones grandes.
+- Saludo hablado con TextToSpeech en español de Colombia si el teléfono ofrece esa voz.
+- Botón de ayuda con opciones todavía pendientes de conectar.
+- Botón de emergencia que permite abrir el marcador para llamar al 123.
+
+IMPORTANTE:
+Esta es la primera base instalable, NO el sistema completo de alertas familiares.
+Todavía no envía notificaciones a otros teléfonos, no guarda ni envía audios y no administra medicamentos.
+No debe usarse como sistema de emergencia ni reemplazar la atención humana o el 123.
+
+Para compilar:
+GitHub Actions ejecutará el flujo definido en .github/workflows/build-apk.yml
+y publicará un artefacto llamado Esperanza-APK.
